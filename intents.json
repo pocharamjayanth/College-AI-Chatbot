@@ -1,0 +1,19 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hey", "Hello", "Anyone there?"],
+      "responses": ["Hello! How can I help you today?", "Hi, welcome to the helpdesk!"]
+    },
+    {
+      "tag": "exams",
+      "patterns": ["When are the exams?", "exam timetable", "6th sem dates"],
+      "responses": ["The 6th-semester exams start on June 15th.", "You can find the schedule on the portal."]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you", "Goodbye"],
+      "responses": ["Goodbye! Have a nice day.", "Take care!"]
+    }
+  ]
+}
